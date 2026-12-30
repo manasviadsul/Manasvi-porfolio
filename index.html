@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manasvi Adsul - Web Developer Portfolio">
+    <title>Manasvi Adsul | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">M<span>.</span>A</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Let's Talk</a>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Manasvi Adsul</span></h1>
+            <h2>I'm a <span class="typing" id="typing"></span></h2>
+            <p class="hero-description">
+                I create modern, responsive and user-friendly websites.
+                I enjoy learning new technologies and turning ideas into reality.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">Explore My Work</a>
+                <a href="#contact" class="secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                    <i data-lucide="github"></i>
+                </a>
+                <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i data-lucide="linkedin"></i>
+                </a>
+                <a href="mailto:your-email@gmail.com" aria-label="Email">
+                    <i data-lucide="mail"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <img src="profile.jpg" alt="Manasvi Adsul">
+            </div>
+            <div class="floating-tag">Web Developer</div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-card">
+            <h3>I'm Manasvi Adsul</h3>
+            <p>
+                I am an aspiring Web Developer passionate about designing
+                and developing websites. I enjoy working with HTML, CSS
+                and JavaScript to create attractive and interactive
+                web experiences.
+            </p>
+            <p>
+                I believe in continuous learning, creativity and improving
+                my technical skills through practical projects.
+            </p>
+            <a href="#contact" class="primary-btn">Let's Connect</a>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills-section" id="skills">
+        <div class="section-heading">
+            <p>WHAT I KNOW</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i data-lucide="code-2"></i>
+                <h3>HTML</h3>
+                <p>Web Page Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <i data-lucide="palette"></i>
+                <h3>CSS</h3>
+                <p>Design & Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <i data-lucide="file-code"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites</p>
+            </div>
+
+            <div class="skill-card">
+                <i data-lucide="code"></i>
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <i data-lucide="github"></i>
+                <h3>GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-card">
+                <i data-lucide="monitor"></i>
+                <h3>Responsive Design</h3>
+                <p>Mobile Friendly UI</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i data-lucide="heart-handshake"></i>
+                </div>
+                <h3>LifeFlow Blood Donor</h3>
+                <p>
+                    A blood donor coordination application
+                    designed to connect donors and recipients.
+                </p>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>SQLite</span>
+                </div>
+                <a href="https://github.com/" target="_blank" class="project-link">
+                    View Project <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i data-lucide="key-round"></i>
+                </div>
+                <h3>Password Generator</h3>
+                <p>
+                    A simple web application that generates
+                    random passwords for users.
+                </p>
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/" target="_blank" class="project-link">
+                    View Project <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i data-lucide="cloud-sun"></i>
+                </div>
+                <h3>Weather Website</h3>
+                <p>
+                    A weather website concept to display
+                    weather information in a simple interface.
+                </p>
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/" target="_blank" class="project-link">
+                    View Project <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+        <div class="section-heading">
+            <p>HAVE A PROJECT IN MIND?</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-card">
+            <h3>Let's Work Together!</h3>
+            <p>
+                Have an idea or want to connect?
+                Feel free to send me an email.
+            </p>
+            <a href="mailto:your-email@gmail.com" class="primary-btn">
+                <i data-lucide="mail"></i> Send Email
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 <span>Manasvi Adsul</span>. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
